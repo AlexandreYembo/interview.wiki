@@ -1,2 +1,2 @@
 # Menu
-[Data Structures and Algorithms](https://github.com/AlexandreYembo/interview/wiki/02---Data-Structures)
+[Data Structures and Algorithms](https://github.com/AlexandreYembo/interview/wiki/Data-Structures-and-Algorithms)
