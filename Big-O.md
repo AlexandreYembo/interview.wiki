@@ -113,7 +113,13 @@ An away to improve this code would be implement a break in the loop in order to 
 ## Rule 2 -  Remove Constants
 Considering the Big O of `O(1 + n/2 + 100)`, we simple do not care about the numbers, because constants we cannot scale, we already know the number. However considering 'n' as a number that can contains an array of 1 element or 100000 elements and it is important and it means that this can be scaled.
 
-The result will be: ```O(n)
+The result will be: `O(n)`
+
+Other examples:
+
+`O(a + 50)` the result will be `O(a)`
+
+` O(2n)` the result will be `O(n)`
 
 
 # Big O Cheat Sheet: -Big Os-
