@@ -133,7 +133,7 @@ a e
 b a
 ...
 e e
-``
+```
 
 **The Big O is `O(n * n)` or simply `O(n^2)`**
 ***
