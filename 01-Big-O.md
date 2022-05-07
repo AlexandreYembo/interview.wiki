@@ -138,6 +138,12 @@ e e
 **The Big O is `O(n * n)` or simply `O(n^2)`**
 ***
 
+# Factorial Time
+## BigO: O(n!)
+The most expensive one, we have a nested loop for every element that you are interacting.
+
+Performance: **```Horrible```**. In the Big-O complexity chart it is considered **```Red```** colour.
+
 # Rules
 ## Rule 1 - Always worst Case
 What is the problem with this function?
