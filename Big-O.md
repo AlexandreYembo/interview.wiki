@@ -7,7 +7,7 @@ Big O notation is the language we use for talking about how long an algorithm ta
 - We can measure what is code that can scale that as the number of Arrays or inputs increases.
 
 ### What is a good code?
-** 1- Readable**
+**1- Readable**
 
 **2- Scalable (Big O)**
 * Speed (Time complexity). 
