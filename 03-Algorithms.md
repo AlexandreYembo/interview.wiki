@@ -1,1 +1,1 @@
-s
+Functions or way to use data structure to write program
