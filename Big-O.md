@@ -123,7 +123,7 @@ function logAllPairOfArray(array){
 }
 logAllPairOfArray(boxes);
 ```
-**Resut**
+**Result:**
 ```
 a a
 a b
