@@ -8,9 +8,9 @@ Big O notation is the language we use for talking about how long an algorithm ta
 
 
 # Linear Time
-## BigO Name: O(n)
+## BigO: O(n)
 
-Performance: ```Fair```. In the Big-O complexity chart it is considered ```Yellow``` colour.
+Performance: **```Fair```**. In the Big-O complexity chart it is considered **```Yellow```** colour.
 
 - Descrition: BigO(n)
 
@@ -22,7 +22,7 @@ Explanation: It takes linear time to find a nemo.
                 5               x
                 4           x
 Number of       3       x
-Operations      2
+Operations      2 
                 1   2   3   4   5
                     Elements
 ```
@@ -51,10 +51,10 @@ Result: ```O(1)```
 Result: ```O(1000)```
 
 # Constant Time
-## BigO Name: O(1)
+## BigO: O(1)
 No matter how many times the array increse, we are always just grabbing the first item in the array. It's a flat line in terms of scalability.
 
-Performance: ```Excellent```. In the Big-O complexity chart it is considered ```Green``` colour.
+Performance: **```Excellent```**. In the Big-O complexity chart it is considered **```Green```** colour.
 
 ### With 1 operation
 ```
@@ -89,6 +89,55 @@ function compressFirstBos(boxes){
 }
 ```
 
+# Quadratic Time
+## BigO: O(n^2)
+
+Every time we have a new element, the **number of operations increase dramatically ** 
+
+Performance: **```Horrible```**. In the Big-O complexity chart it is considered **```Red```** colour.
+
+```
+                9          x
+                8         
+                7          
+                6         
+                5        
+                4              
+                3       x    
+Number of       2      
+Operations      1   
+                0   1   2   3   4 
+                    Elements
+```
+
+An example is we want to log al pair of array
+``` js
+const boxes ['a', 'b', 'c', 'd', 'e']
+
+function logAllPairOfArray(array){
+   for(let i = 0; i < array.length; i++){
+      for(let j = 0; j < array.length; j++){
+        console.log(array[i], array[j]);
+      }
+   }
+}
+logAllPairOfArray(boxes);
+```
+**Resut**
+```
+a a
+a b
+a c
+a d
+a e
+b a
+...
+e e
+``
+
+**The Big O is `O(n * n)` or simply `O(n^2)`**
+***
+
 # Rules
 ## Rule 1 - Always worst Case
 What is the problem with this function?
@@ -111,7 +160,7 @@ Considering that NEMO is not at the beginning of the array, the first rule says 
 An away to improve this code would be implement a break in the loop in order to stop the loop when nemo is found!
 
 ## Rule 2 -  Remove Constants
-Considering the Big O of `O(1 + n/2 + 100)`, we simple do not care about the numbers, because constants we cannot scale, we already know the number. However considering 'n' as a number that can contains an array of 1 element or 100000 elements and it is important and it means that this can be scaled.
+Considering the Big O of `O(1 + n/2 + 100)`, we simple do not care about the numbers, because constants we cannot scale, we already know the number. However considering 'n' as a number that can contains an array of 1 element or 100000 elements and it is important and it means that this can be scaled, hence this is going to be measure as 'linear time complexity'
 
 The result will be: `O(n)`
 
@@ -119,8 +168,35 @@ Other examples:
 
 `O(a + 50)` the result will be `O(a)`
 
-` O(2n)` the result will be `O(n)`
+```js
+function compressBoxTwice(boxes){
+   boxes.forEach(function(boxes) {
+     console.log(boxes)
+   }
 
+   boxes.forEach(function(boxes) {
+     console.log(boxes)
+   }
+}
+```
+` this code is: O(2n)` the result will be `O(n)`
+
+
+## Rule 3 - Different terms for inputs
+
+When we have 2 or more parameters, such this example:
+```js
+function compressBoxTwice(boxes, boxes2){
+   boxes.forEach(function(boxes) {
+     console.log(boxes)
+   }
+
+   boxes2.forEach(function(boxes) {
+     console.log(boxes)
+   }
+}
+```
+The `Big O` of this code is: **`Big O(a + b)`**. The reason that we should not use `Big O(n)` even tough there are 2 foreach, means that for this scenario, one input can have more items or less items comparing with the second input.
 
 # Big O Cheat Sheet: -Big Os-
 **O(1)** Constant- no loops
