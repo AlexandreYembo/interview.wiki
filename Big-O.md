@@ -89,15 +89,13 @@ function compressFirstBos(boxes){
 }
 ```
 
-
-
 # Rules
-## 1- Always worst Case
+## Rule 1 - Always worst Case
 What is the problem with this function?
 
-`const arr = ['dory', 'bruce', 'marlin', 'nemo', 'gill', bloat', 'nigel']`
-
 ``` js
+const arr = ['dory', 'bruce', 'marlin', 'nemo', 'gill', bloat', 'nigel']
+
  function findNemo(array){
    for(let i = o; i < array.length; i++){
      if(array[I] === 'nemo'){
@@ -108,7 +106,14 @@ What is the problem with this function?
 findNemo(arr);
 ```
 
-Considering that NEMO is not at the beginning of the array, the first rule says that we already have to consider the worst so it means NEMO can be at the last index of the array. But wrong thing on this function is that even tough the 'nemo' was found, the loop still proceed for the next until the very last index of the array.
+Considering that NEMO is not at the beginning of the array, the first rule says that we already have to consider the worst so it means _**NEMO can be at the last index of the array**_. But the wrong on this function is that even tough the 'nemo' was found, the loop still proceed for the next until the very last index of the array.
+
+An away to improve this code would be implement a break in the loop in order to stop the loop when nemo is found!
+
+## Rule 2 -  Remove Constants
+
+
+
 
 # Big O Cheat Sheet: -Big Os-
 **O(1)** Constant- no loops
