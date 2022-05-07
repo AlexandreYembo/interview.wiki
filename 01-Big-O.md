@@ -15,8 +15,11 @@ Big O notation is the language we use for talking about how long an algorithm ta
     * how much time that the function takes to run?
     * how many operation it will cost?
 
+**You want things to go faster, you might need to sacrifice more memory**
+
 * Memory (Space Complexity)
     * Computer has a limited memory
+**You want to use less memory, so you might need to increase the speed**
 
 ***
 
