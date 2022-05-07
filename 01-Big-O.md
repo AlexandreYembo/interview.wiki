@@ -23,9 +23,9 @@ Big O notation is the language we use for talking about how long an algorithm ta
 **You want to use less memory, so you might need to increase the speed**
 
 ***
-
-# Linear Time
-## BigO: O(n)
+# Time complexity
+## Linear Time
+### BigO: O(n)
 
 Performance: **```Fair```**. In the Big-O complexity chart it is considered **```Yellow```** colour.
 
@@ -46,7 +46,7 @@ Operations      2
 
 
 
-## Implementation:
+#### Implementation:
 ```c#
     public void Linear(string[] arr){
         for(var i = 0; i < arr.Length; i++){
@@ -67,13 +67,13 @@ Result: ```O(1)```
 ```
 Result: ```O(1000)```
 
-# Constant Time
-## BigO: O(1)
+## Constant Time
+### BigO: O(1)
 No matter how many times the array increse, we are always just grabbing the first item in the array. It's a flat line in terms of scalability.
 
 Performance: **```Excellent```**. In the Big-O complexity chart it is considered **```Green```** colour.
 
-### With 1 operation
+##### With 1 operation
 ```
                 4               
                 3           
@@ -89,7 +89,7 @@ function compressFirstBos(boxes){
 }
 ```
 
-### With 2 operations
+##### With 2 operations
 ```
                 4               
                 3           
@@ -106,8 +106,8 @@ function compressFirstBos(boxes){
 }
 ```
 
-# Quadratic Time
-## BigO: O(n^2)
+## Quadratic Time
+### BigO: O(n^2)
 
 Every time we have a new element, the **number of operations increase dramatically ** 
 
@@ -153,13 +153,50 @@ e e
 ```
 
 **The Big O is `O(n * n)` or simply `O(n^2)`**
-***
 
-# Factorial Time
-## BigO: O(n!)
+## Factorial Time
+### BigO: O(n!)
 The most expensive one, we have a nested loop for every element that you are interacting.
 
 Performance: **```Horrible```**. In the Big-O complexity chart it is considered **```Red```** colour.
+
+***
+# Space Complexity
+Follow the code:
+```js
+function myFunction(n){
+   for(let i = 0; i < n.length; i++){
+      console.log('hi!')
+   }
+}
+
+myFunction([1,2,3,4,5]);
+```
+
+What is the space complexity of it?
+
+Space complexity means additional space, so we do not really care how big the input, but when we call the function we reserve the space in memory. The Big in this case is: **Big O = O(1)**
+
+**Another example**
+```js
+function myFunction(n){
+   let myArray = []; //Allocate space in Memory
+   for(let i = 0; i < n.length; i++){. // i = 0 allocate space in memory
+      myArray[i] = "hi"
+   }
+   return myArray;
+}
+
+myFunction([1,2,3,4,5]);
+```
+In this case we are adding one element per operation to the array. What is the complexity here?
+**We create variables (i = 0)**
+
+**We create data structure myArray**
+
+The big O for this case is: **Big O = O(n)**
+
+
 
 # Rules
 ## Rule 1 - Always worst Case
