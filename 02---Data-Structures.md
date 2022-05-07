@@ -1,1 +1,1 @@
-s
+Way to store data
