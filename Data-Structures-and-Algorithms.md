@@ -1,5 +1,5 @@
-[Big O](https://github.com/AlexandreYembo/interview/wiki/01-Big-O)
+[Big O](https://github.com/AlexandreYembo/interview/wiki/Big-O)
 
-[Data Structures](https://github.com/AlexandreYembo/interview/wiki/02-Data-Structures)
+[Data Structures](https://github.com/AlexandreYembo/interview/wiki/Data-Structures)
 
-[Algorithms](https://github.com/AlexandreYembo/interview/wiki/03-Algorithms)
+[Algorithms](https://github.com/AlexandreYembo/interview/wiki/Algorithms)
