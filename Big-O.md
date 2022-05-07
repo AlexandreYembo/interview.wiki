@@ -238,7 +238,7 @@ Then: x^2 (x * x) = 25
 and 3x = 15
 and 100 (constant)
 and x/2 = 2.5
-``
+```
 In this case `100` is the dominant term because represents the bigger number, however considering that we should drop the constant because we alway have to be worried about scale and things intend to be large, so the dominant will be `x^2` that is the second bigger number. Another example now comparing x = 500
 ```
 Considering x = 500
@@ -246,7 +246,7 @@ Then: x^2 (x * x) = 250000
 and 3x = 1500
 and 100 (constant)
 and x/2 = 250
-``
+```
 In this case you can see that `x^2` or `x * x` is equals 250000 and intend to be larger because it scales depending on the number of elements of the array.
 
 
