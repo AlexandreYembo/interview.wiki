@@ -111,8 +111,9 @@ Considering that NEMO is not at the beginning of the array, the first rule says 
 An away to improve this code would be implement a break in the loop in order to stop the loop when nemo is found!
 
 ## Rule 2 -  Remove Constants
+Considering the Big O of `O(1 + n/2 + 100)`, we simple do not care about the numbers, because constants we cannot scale, we already know the number. However considering 'n' as a number that can contains an array of 1 element or 100000 elements and it is important and it means that this can be scaled.
 
-
+The result will be: ```O(n)
 
 
 # Big O Cheat Sheet: -Big Os-
