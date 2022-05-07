@@ -1,1 +1,1 @@
-Tests
+<a href="javascript:history.back()" onclick="#">Go Back</a>
