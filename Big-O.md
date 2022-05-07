@@ -147,7 +147,7 @@ const arr = ['dory', 'bruce', 'marlin', 'nemo', 'gill', bloat', 'nigel']
 
  function findNemo(array){
    for(let i = o; i < array.length; i++){
-     if(array[I] === 'nemo'){
+     if(array[i] === 'nemo'){
        console.log('Found NEMO!');
      }
    }
@@ -164,7 +164,7 @@ Considering the Big O of `O(1 + n/2 + 100)`, we simple do not care about the num
 
 The result will be: `O(n)`
 
-Other examples:
+**Other examples:**
 
 `O(a + 50)` the result will be `O(a)`
 
@@ -198,6 +198,60 @@ function compressBoxTwice(boxes, boxes2){
 ```
 The `Big O` of this code is: **`Big O(a + b)`**. The reason that we should not use `Big O(n)` even tough there are 2 foreach, means that for this scenario, one input can have more items or less items comparing with the second input.
 
+```js
+function compressBoxTwice(boxes, boxes2){
+   boxes.forEach(function(boxes) {
+      boxes2.forEach(function(boxes) {
+     console.log(boxes)
+     }
+   }  
+}
+```
+The `Big O` of this code is: **`Big O(a * b)`**. When we have nested loop in multiple instead of sum the Big O.
+
+
+## Rule 4 - Drop Non-dominant terms
+Considering the example bellow:
+``` js
+function printAllNumbersThenAllPairSums(numbers){
+  numbers.forEach(function(number){
+    console.log(number);
+  });
+
+  numbers.forEach(function(firstNumber){
+    numbers.forEach(function(secondNumber){
+    console.log(firstNumber + secondNumber);
+    });
+  });
+}
+```
+
+The big O is `0(n + n^2)`. For this rule we drop the non dominant term, it means that we only keep the one that is more costs in terms of performance, in that case we care only in the most important term. **So the result will be ` O(n^2)` and we drop `n` because this is not important.**
+
+**Other examples:**
+
+`O(x^2+3x+1000+x/2)` we simply by dropping non-dominant term when:
+
+```
+Considering x = 5
+Then: x^2 (x * x) = 25
+and 3x = 15
+and 100 (constant)
+and x/2 = 2.5
+``
+In this case `100` is the dominant term because represents the bigger number, however considering that we should drop the constant because we alway have to be worried about scale and things intend to be large, so the dominant will be `x^2` that is the second bigger number. Another example now comparing x = 500
+```
+Considering x = 500
+Then: x^2 (x * x) = 250000
+and 3x = 1500
+and 100 (constant)
+and x/2 = 250
+``
+In this case you can see that `x^2` or `x * x` is equals 250000 and intend to be larger because it scales depending on the number of elements of the array.
+
+
+
+
 # Big O Cheat Sheet: -Big Os-
 **O(1)** Constant- no loops
 
@@ -224,6 +278,7 @@ Comparisons (<, >, ==)
 Looping (for, while)
 
 Outside Function call (function())
+
 
 ## Rule Book
 **Rule 1:** Always worst Case
