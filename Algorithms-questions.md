@@ -14,7 +14,7 @@ should return `false`
 
 should return `true`
 
-**Solution:**
+#### Solution:
 
 1- we will have 2 parameters (arrays) and the function will return **true/false**
 
