@@ -1,0 +1,73 @@
+# 1- Given 2 arrays, create a function that let's a user know (true/false) whether these two arrays contain any common items.
+
+For example:
+
+**const array1 = ['a', 'b', 'c', 'x']**
+
+**const array2 = ['z', 'y', 'i']**
+
+should return `false`
+
+**const array1 = ['a', 'b', 'c', 'x']**
+
+**const array2 = ['z', 'y', 'x']**
+
+should return `true`
+
+**Solution:**
+
+1- we will have 2 parameters (arrays) and the function will return **true/false**
+
+2- Do we have time, space and memory? How large will the array get? arrays(no limit)
+
+3- come up with a brutal solution that is** not the most efficient**, but brings the result
+
+```js
+const array1 = ['a', 'b', 'c', 'x'];
+const array2 = ['z', 'y', 'x'];
+
+function containsCommonItem(arr1, arr2){
+   for(let i = 0; i < arr1.length; i++){
+       for(let j = 0; j < arr2.length; j++){
+           if(arr1[i] == arr2[j]){
+               return true;
+           }
+       }
+   }
+   return false;
+}
+
+containsCommonItem(array1, array2);
+```
+
+4- This approach is not the best (we have nested loop that is the `bigO O(a*b) = O(n^2)`)
+
+5- A better solution:
+
+a) create a function that takes the first array and convert to an object. This object will contain:
+
+```json
+{
+ "a": true,
+ "b": true,
+ "c": true,
+ "x": true
+}
+```
+
+b) the implementation will be:
+
+```js
+const array1 = ['a', 'b', 'c', 'x'];
+const array2 = ['z', 'y', 'x'];
+
+function containsCommonItem(arr1, arr2){
+     for(let i = 0; i < arr1.length; i++){  //create object where properties === items in the array
+      
+     }
+}
+
+
+``
+
+The big O of this function will be `bigO = O(a+b)`
