@@ -83,7 +83,7 @@ containsCommonItem(array1, array2);
 
 The big O of this function will be `bigO = O(a+b)`
 
-Now to make it more simple and readable, the result will be:
+### Now to make it more simple and readable, the result will be:
 ```js
 function containsCommonItem(arr1, arr2){
    return arr1.some(item => arr2.includes(item));
