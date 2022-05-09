@@ -85,7 +85,7 @@ The big O of this function considering  **Time Complexity** will be `bigO = O(a+
 
 The big O of this function considering  **Space Complexity** will be `bigO = O(a)`
 
-The space complexity is more heavy, because we are creating an object, and then adding the item one by one to the object, however, time complexity is light because we are not increasing the number of operation when the arrays grow.
+### The space complexity is more heavy, because we are creating an object, and then adding the item one by one to the object, however, time complexity is light because we are not increasing the number of operation when the arrays grow.
 
 ### Now to make it more simple and readable, the result will be:
 ```js
