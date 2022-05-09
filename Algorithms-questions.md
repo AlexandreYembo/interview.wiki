@@ -62,12 +62,23 @@ const array1 = ['a', 'b', 'c', 'x'];
 const array2 = ['z', 'y', 'x'];
 
 function containsCommonItem(arr1, arr2){
-     for(let i = 0; i < arr1.length; i++){  //create object where properties === items in the array
-      
-     }
+    let myObj = {};
+    for(let i = 0; i < arr1.length; i++){  //create object where properties === items in the array
+        if(!myObj[arr1[i]]){
+           const item = arr1[i];
+           map[item] = true;
+        }
+    }
+
+    for(let j = 0; j < arr2.length; j++){
+       if(myObj[arr2[j]]){
+          return true;
+       }
+    }
+   return false;
 }
 
-
-``
+containsCommonItem(array1, array2);
+```
 
 The big O of this function will be `bigO = O(a+b)`
