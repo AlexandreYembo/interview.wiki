@@ -15,7 +15,7 @@
 
 5. Have the smallest footprint of any data structure.
 
-Operation performance:
+# Operation performance:
 
 | lookup  |  O(1)| Constant time (Super fast)|
 | ------------- | ------------- | --------|
