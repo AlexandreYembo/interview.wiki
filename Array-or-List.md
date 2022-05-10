@@ -15,8 +15,10 @@
 
 5. Have the smallest footprint of any data structure.
 
-| lookup  |  O(1)|
-| ------------- | ------------- |
-|**push**|  **O(1)**  |
-| **insert**|**O(n)** |
-| **delete**|**O(n)** |
+Operation performance:
+
+| lookup  |  O(1)| Constant time (Super fast)|
+| ------------- | ------------- | --------|
+|**push**|  **O(1)**  | **Constant time (Super fast)**|
+| **insert**|**O(n)** | **Linear time**|
+| **delete**|**O(n)** |**Linear time** |
