@@ -11,7 +11,7 @@ string, boolean, integer, double, etc
 
 Data structure is used to organize `Data Types`. The most popular are:
 
-1. [Arrays](https://github.com/AlexandreYembo/interview/wiki/Array-or-List)
+[1. Arrays](https://github.com/AlexandreYembo/interview/wiki/Array-or-List)
 
 2. Stacks
 
