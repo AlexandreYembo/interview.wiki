@@ -1,6 +1,6 @@
 1. Organize items sequentially
 
-| Index| Item|
+| Indice| Item|
 | --- | --- |
 | 0 | Pineapple |
 | 1 | Apple |
@@ -13,4 +13,4 @@
 
 4. Store in contiguous memory, that is in order
 
-5. Have the smallest footprint of any. 
+5. Have the smallest footprint of any data structure.
