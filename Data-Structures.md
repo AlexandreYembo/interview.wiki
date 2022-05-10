@@ -26,3 +26,30 @@ Data structure is used to organize `Data Types`. The most popular are:
 7. Graphs
 
 8. Hash Tables
+
+# Operations on Data Structure
+
+### Insertion
+
+Add a new data item to a collection
+
+### Deletion
+
+Remove a data item from our collection
+
+### Traversal
+
+Access each data item exactly once from a collection that can be processed.
+
+
+### Searching
+
+Find a location of data item, if exists in the collection.
+
+### Sorting
+
+Data item that is sorted in the collection.
+
+### Access
+
+Probably the most important, how do we access a data item from the collection?
