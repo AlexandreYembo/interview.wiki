@@ -72,7 +72,7 @@ var a = 1;
 ```
 Memory store
 :
-| Indice  |  number of bits| total of bits| total of bytes| variable stored|
+| Indice (Shelve)  |  number of bits| total of bits| total of bytes| variable stored|
 | ------- | ------| --------|---------|--------|
 |0| 00000000| 8 bits| 1 byte | **a = 1**|
 |1| 00000000| 8 bits| 1 byte |**a = 1**|
