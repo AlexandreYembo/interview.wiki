@@ -76,6 +76,8 @@ In system that is 32 bits, for each letter we store 4 shelves, it means that for
 ```
 var a = 1;
 ```
+This variable will take **4 bytes** of the memory
+
 ### Memory store:
 
 | Indice (Shelve)  |  number of bits| total of bits| total of bytes| variable stored|
