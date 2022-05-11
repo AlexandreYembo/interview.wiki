@@ -122,3 +122,12 @@ In Javascript we never allocate memory, so we do not need to care about, because
 |**append**|  **O(1)** or O(n)  | **Constant time or Linear time**|
 | **insert**|**O(n)** | **Linear time**|
 | **delete**|**O(n)** |**Linear time** |
+
+### Append
+Time complexity = O(1) / O(n)
+
+When we have 4 blocks of space, and we add another letter, it is going to loop to the items in the array, it will copy them and will move to a different location now with 8 blocks of space. So when we have this lopping the operation becomes `O(n)`
+['a', 'b', 'c', 'd', 'e']
+
+append:
+['a', 'b', 'c', 'd', 'e', x, '', '', '']
