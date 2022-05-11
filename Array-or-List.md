@@ -70,8 +70,8 @@ In system that is 32 bits, for each letter we store 4 shelves, it means that for
 ```
 var a = 1;
 ```
-Memory store
-:
+### Memory store:
+
 | Indice (Shelve)  |  number of bits| total of bits| total of bytes| variable stored|
 | ------- | ------| --------|---------|--------|
 |0| 00000000| 8 bits| 1 byte | **a = 1**|
