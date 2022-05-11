@@ -90,3 +90,35 @@ This variable will take **4 bytes** of the memory
 |5| 00000000| 8 bits| 1 byte |-------- |
 |6| 00000000| 8 bits| 1 byte |---------|
 |7| 00000000| 8 bits| 1 byte |---------|
+
+# Static Arrays vs Dynamic Arrays
+### Static Arrays 
+Are defined with size fixed, you will need to specify t he number of elements that your array will have.
+
+Arrays are allocated with adjacent blocks of memory when they are created, there is not guarantee that after allocating that you can keep adding items on, specially in order.
+
+| lookup  |  O(1)| Constant time (Super fast)|
+| ------------- | ------------- | --------|
+|**push**|  **O(1)**  | **Constant time (Super fast)**|
+| **insert**|**O(n)** | **Linear time**|
+| **delete**|**O(n)** |**Linear time** |
+
+### Dynamic Arrays
+Allows us to copy and rebuild an array at a new location, which with more memory.
+
+Examples:
+
+In C++:
+
+```c++
+int a[20]; //Array has a space of 20 items
+int b[5] {1,2,3,4,5} // Static Array
+```
+
+In Javascript we never allocate memory, so we do not need to care about, because it works with Dynamic Arrays
+
+| lookup  |  O(1)| Constant time (Super fast)|
+| ------------- | ------------- | --------|
+|**append**|  **O(1)** or O(n)  | **Constant time or Linear time*|
+| **insert**|**O(n)** | **Linear time**|
+| **delete**|**O(n)** |**Linear time** |
