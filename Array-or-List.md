@@ -119,6 +119,6 @@ In Javascript we never allocate memory, so we do not need to care about, because
 
 | lookup  |  O(1)| Constant time (Super fast)|
 | ------------- | ------------- | --------|
-|**append**|  **O(1)** or O(n)  | **Constant time or Linear time*|
+|**append**|  **O(1)** or O(n)  | **Constant time or Linear time**|
 | **insert**|**O(n)** | **Linear time**|
 | **delete**|**O(n)** |**Linear time** |
