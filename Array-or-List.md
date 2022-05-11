@@ -25,26 +25,60 @@
 
 ## Example:
 ```js
-const strings = ['a', 'b', 'c', 'd'];
-
-
-
+const myArray = ['a', 'b', 'c', 'd'];
 ```
+Add a new item to the array
+```js
+myArray.push('e'); 
+```
+Time complexity = O(1)
+
+['a', 'b', 'c', 'd', 'e']
+
+Remove the last item from the array
+```js
+myArray.pop();
+```
+['a', 'b', 'c']
+
+Time complexity = O(1)
+
+Add the item at the beginning of the array. This function realocate all the elements that are allocated for the index in the memory, because we are adding an item to the beginning, it means that we are performing a looping.
+```js
+myArray.unshift('x'); 
+```
+
+Time complexity =  O(n)
+
+['x', 'a', 'b', 'c', 'd']
+
+Add the item to the middle of the array. Splice(index, number of items to be deleted, items to be added)
+
+This function replace the item that was specified in the function and shift the rest of items to the next positions
+```js
+myArray.splice(2, 0, 'x')
+```
+
+Time complexity =  O(n/2) = O(n)
+
+['a', 'b', 'x', 'c', 'd']
+
+**O(n/2) means because when we splice to add the value in a specific position, we perform only half of the operation, however we remove the constants and the time complexity will be O(n)**
+
 In system that is 32 bits, for each letter we store 4 shelves, it means that for the array that has a size = 4 we will store `4*4 = 16 bytes`.
 
 ```
 var a = 1;
-
-memory:
-| Indice  |  number of bits| total of bits| variable stored|
-| ------- | ------| --------|
-|0| 00000000| 8 bits| **a = 1**|
-|1| 00000000| 8 bits|**a = 1**|
-|2| 00000000| 8 bits|**a = 1**|
-|3| 00000000| 8 bits|**a = 1**|
-|4| 00000000| 8 bits|-------- |
-|5| 00000000| 8 bits|-------- |
-|6| 00000000| 8 bits|---------|
-|7| 00000000| 8 bits|---------|
-
 ```
+Memory store
+:
+| Indice  |  number of bits| total of bits| total of bytes| variable stored|
+| ------- | ------| --------|---------|--------|
+|0| 00000000| 8 bits| 1 byte | **a = 1**|
+|1| 00000000| 8 bits| 1 byte |**a = 1**|
+|2| 00000000| 8 bits| 1 byte |**a = 1**|
+|3| 00000000| 8 bits| 1 byte |**a = 1**|
+|4| 00000000| 8 bits| 1 byte |-------- |
+|5| 00000000| 8 bits| 1 byte |-------- |
+|6| 00000000| 8 bits| 1 byte |---------|
+|7| 00000000| 8 bits| 1 byte |---------|
