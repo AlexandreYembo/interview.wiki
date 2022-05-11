@@ -68,6 +68,8 @@ Time complexity =  O(n/2) = O(n)
 
 **O(n/2) means because when we splice to add the value in a specific position, we perform only half of the operation, however we remove the constants and the time complexity will be O(n)**
 
+***
+
 In system that is 32 bits, for each letter we store 4 shelves, it means that for the array that has a size = 4 we will store `4*4 = 16 bytes`.
 
 ```
