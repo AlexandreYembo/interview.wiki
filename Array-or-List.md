@@ -27,6 +27,7 @@
 ```js
 const myArray = ['a', 'b', 'c', 'd'];
 ```
+### Push
 Add a new item to the array
 ```js
 myArray.push('e'); 
@@ -35,6 +36,7 @@ Time complexity = O(1)
 
 ['a', 'b', 'c', 'd', 'e']
 
+### Pop
 Remove the last item from the array
 ```js
 myArray.pop();
@@ -43,15 +45,16 @@ myArray.pop();
 
 Time complexity = O(1)
 
+### Unshift
 Add the item at the beginning of the array. This function realocate all the elements that are allocated for the index in the memory, because we are adding an item to the beginning, it means that we are performing a looping.
 ```js
 myArray.unshift('x'); 
 ```
-
 Time complexity =  O(n)
 
 ['x', 'a', 'b', 'c', 'd']
 
+### Splice
 Add the item to the middle of the array. Splice(index, number of items to be deleted, items to be added)
 
 This function replace the item that was specified in the function and shift the rest of items to the next positions
