@@ -24,6 +24,7 @@
 | **delete**|**O(n)** |**Linear time** |
 
 ## Example:
+Given an array:
 ```js
 const myArray = ['a', 'b', 'c', 'd'];
 ```
