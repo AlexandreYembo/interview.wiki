@@ -29,7 +29,7 @@ Given an array:
 const myArray = ['a', 'b', 'c', 'd'];
 ```
 ### Push
-Add a new item to the array
+Add a new item to the end of the array
 ```js
 myArray.push('e'); 
 ```
