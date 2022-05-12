@@ -132,8 +132,8 @@ When we have 4 blocks of space, and we add another letter, it is going to loop t
 append:
 ['a', 'b', 'c', 'd', 'e', x, '', '', '']
 
-<details>
-  <summary>Implementing an array from Scratch in Javascript</summary>
+ <details>
+ <summary>Implementing an array from Scratch in Javascript</summary>
 
 ```js
 class MyArray {
