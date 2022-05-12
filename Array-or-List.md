@@ -134,6 +134,7 @@ append:
 
 <details>
   <summary>Implementing an array from Scratch in Javascript</summary>
+
 ```js
 class MyArray {
   constructor() {
