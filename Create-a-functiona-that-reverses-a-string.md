@@ -29,3 +29,8 @@ function reverse(input){
 ```js
 const reverse => input) => input.split('').reverse().join(''); // it will reverse the string
 ```
+
+### Another cleaner way you can use spread operator
+```js
+const reverse => input) => [...input].reverse().join(''); // it will reverse the string
+```
