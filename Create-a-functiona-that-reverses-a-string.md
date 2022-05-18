@@ -28,5 +28,4 @@ function reverse(input){
 ### Another cleaner way
 ```js
 const reverse => input) => input.split('').reverse().join(''); // it will reverse the string
-}
 ```
