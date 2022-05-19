@@ -15,7 +15,8 @@
 
 [Given 2 arrays sorted, can you merge them into an array](https://github.com/AlexandreYembo/interview/wiki/Given-2-arrays-sorted,-can-you-merge-them-into-an-array)
 
-[1. Two Sum (TODO)](https://leetcode.com/problems/two-sum/description/)
+[1. Two Sum](https://leetcode.com/problems/two-sum/description/)
+[1. Two Sum Result](https://github.com/AlexandreYembo/interview/blob/main/Interview/Interview/Code/DataStructures/Arrays/TwoSum.cs)
 
 [2. Maximum Subarray(TODO)](https://leetcode.com/problems/maximum-subarray/description/)
 
