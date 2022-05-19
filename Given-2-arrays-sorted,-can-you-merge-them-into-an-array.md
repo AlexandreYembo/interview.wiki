@@ -16,14 +16,16 @@ function reverseString(input1, input2){
     var auxInput1 = 0;
 
      for(var i = 0; i < input2.length;){
+       //the item in the current position of array1 is less then array2, add value to the array1
        if(input1[auxInput1] <= input2[i] && input1[auxInput1] !== undefined){
           newArray.push(input1[auxInput1]);
 	  auxInput1++;
        }
+       //the item in the current position of array2 is less then array1, add value to the array2
        else if(input1[auxInput1] >= input2[i] && input2[i] !== undefined){
           newArray.push(input2[i]);
 	  i++;
-
+         //at the very end we validate, array2 is undefined, means that we are in the out of range index, so we also compare the array1, if still has item, we add to the last position of the array
          if(input2[i] === undefined && input1[auxInput1] !== undefined){
 	   newArray.push(input1[auxInput1]);
 	 }
