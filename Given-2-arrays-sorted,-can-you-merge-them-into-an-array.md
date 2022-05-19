@@ -6,7 +6,8 @@ Array2 [4,6,30]
 ### Output:
 Array: [0,3,4,4,6,30,31]
 
-```js my implementation
+### My implementation:
+```js 
 var arr1 = [0,3,4,31];
 var arr2 = [4,6,30]
 
