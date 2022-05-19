@@ -42,3 +42,5 @@ function reverseString(input1, input2){
      console.log(newArray);
 }
 ```
+
+This function has a big O(n)
