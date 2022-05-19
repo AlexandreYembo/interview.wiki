@@ -14,3 +14,17 @@
 [Create a function that reverses a string](https://github.com/AlexandreYembo/interview/wiki/Create-a-function-that-reverses-a-string)
 
 [Given 2 arrays sorted, can you merge them into an array](https://github.com/AlexandreYembo/interview/wiki/Given-2-arrays-sorted,-can-you-merge-them-into-an-array)
+
+[1. Two Sum (TODO)](https://leetcode.com/problems/two-sum/description/)
+
+[2. Maximum Subarray(TODO)](https://leetcode.com/problems/maximum-subarray/description/)
+
+[3. Move Zeroes (TODO)](https://leetcode.com/problems/move-zeroes/description/)
+
+[4. Contains Duplicate (TODO)](https://leetcode.com/problems/contains-duplicate/description/)
+
+[5. Rotate Array (TODO)](https://leetcode.com/problems/rotate-array/description/)
+
+Bonus: This question is the type of problems that can be done using what we know about arrays, or even regular expressions.
+
+[Longest Word](https://www.coderbyte.com/language/Longest%20Word)
